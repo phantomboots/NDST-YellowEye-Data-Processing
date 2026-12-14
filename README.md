@@ -1,3 +1,5 @@
+Yelloweye data processing code is now being developed here: https://gitlab.com/dfo-msea/rov-data-tools/NDST-ROV-Data-Processing
+
 **Hypack RAW Data Parser_YellowEye**
 
 This script is designed to read in .RAW formatted data file, collected by the Navigation software Hypack. These .RAW files are tab delimeted, with a number of file header rows and one row for each device sensor reading. The data files have unequal number of columns, and are read in with data.table::fread() to handle this input file structure and fill rows with less columns with N/A values.
